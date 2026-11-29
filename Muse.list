@@ -1,0 +1,13 @@
+# Meta Muse (muse.ai) - Loon 极简独立分流规则（零连坐主力版）
+# Repo: https://github.com/qq2292228620-svg/Muse.Loon.rule
+# 用法：在 Loon「配置 -> 规则 -> 远程规则 -> +」添加本文件 Raw 链接，策略选择你指定的节点/策略组，
+#       并将该远程规则拖至通用 AI / Facebook / Proxy 远程规则的上方。
+# 说明：
+#   1. 覆盖 Muse 网页主站、云端虚拟机 (metaaivm.com)、用户产物/附件 (metaaiusercontent.com) 与后端 Edge API (meta.ai)。
+#   2. 默认剔除 auth.meta.com / accountscenter.meta.com / stripe.com，避免日常连坐 Quest / Instagram / 全网支付。
+#   3. 首次注册、1 美元年龄验证或 Token 过期重登时，请临时切 Loon「全局代理」锁定同一住宅节点。
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
