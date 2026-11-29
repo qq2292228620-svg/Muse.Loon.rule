@@ -1,7 +1,7 @@
-# Meta Muse (muse.ai) - Loon 完整版（含 Meta 登录鉴权域，可选）
+# Meta Muse (muse.ai) - Loon 完整版（含 Meta / Facebook 登录与 Graph API 鉴权域，可选）
 # Repo: https://github.com/qq2292228620-svg/Muse.Loon.rule
-# 警告：本规则包含 auth.meta.com 与 accountscenter.meta.com。
-#       若日常使用 Quest / Ray-Ban / Instagram，请改用主力版 Muse.list，避免连坐其他 Meta 产品登录。
+# 警告：本规则包含 auth.meta.com、accountscenter.meta.com 及 Facebook 登录/Graph API 域。
+#       若日常重度使用 Facebook 主站 / Quest / Ray-Ban，请改用主力版 Muse.list，避免连坐其他 Meta 产品。
 
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
@@ -11,3 +11,6 @@ DOMAIN,auth.meta.com
 DOMAIN,accountscenter.meta.com
 DOMAIN,meta.graph.meta.com
 DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,www.facebook.com

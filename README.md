@@ -13,7 +13,7 @@
 ### 2. 含 Meta 鉴权可选版（仅限无其他 Meta 产品冲突时选用）
 - **Raw 链接**：
   https://raw.githubusercontent.com/qq2292228620-svg/Muse.Loon.rule/main/Muse_WithAuth.list
-- **额外包含**：`auth.meta.com`、`accountscenter.meta.com`、`meta.graph.meta.com`、`ar.graph.meta.com`。
+- **额外包含**：`auth.meta.com`、`accountscenter.meta.com`、`meta.graph.meta.com`、`ar.graph.meta.com`、`graph.facebook.com`、`b-graph.facebook.com`、`www.facebook.com`。
 
 ---
 
